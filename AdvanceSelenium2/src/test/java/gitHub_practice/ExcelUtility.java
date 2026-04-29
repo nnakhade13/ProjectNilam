@@ -10,6 +10,7 @@ public class ExcelUtility {
 		FileInputStream fis= new FileInputStream("./Testdata/testScriptdata.xlsx");
 		Workbook wb = WorkbookFactory.create(fis);
 		String data = wb.getSheet(sh).getRow(rowno).getCell(cellno).toString();
+		System.out.println("update");
 		return data;
 		
 	}
